@@ -1656,6 +1656,105 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Mechanical:MountingHole"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "H"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MountingHole"
+				(at 0 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Mounting Hole without connection"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "mounting hole"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "MountingHole*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "MountingHole_0_1"
+				(circle
+					(center 0 0)
+					(radius 1.27)
+					(stroke
+						(width 1.27)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Regulator_Switching:AP63205WU"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -3092,12 +3191,6 @@
 		(uuid "f7224096-eea5-4e8a-b0ad-a49f7d833a76")
 	)
 	(junction
-		(at 236.22 45.72)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "09e66938-ed38-45aa-89a6-6b103d316e28")
-	)
-	(junction
 		(at 121.92 129.54)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3152,6 +3245,12 @@
 		(uuid "8e998391-0f73-4e1f-be61-2215ec038966")
 	)
 	(junction
+		(at 121.92 114.3)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "92a7f84e-4a31-4b09-8c1e-fafa9a6820b6")
+	)
+	(junction
 		(at 193.04 119.38)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3162,6 +3261,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a4cccce1-09f2-49c9-92d8-139a2fdc60eb")
+	)
+	(junction
+		(at 243.84 114.3)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "abb03b7c-c7aa-45d6-a282-c29b5e2a1516")
 	)
 	(junction
 		(at 190.5 111.76)
@@ -3182,12 +3287,6 @@
 		(uuid "c85f3120-c474-45ae-b74b-45b2273844ba")
 	)
 	(junction
-		(at 193.04 45.72)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "cd487b76-d805-4a4b-a4d8-d9903f678ce0")
-	)
-	(junction
 		(at 259.08 74.93)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3200,6 +3299,12 @@
 		(uuid "da9a4050-18b6-416b-ba40-61dc9dcdc778")
 	)
 	(junction
+		(at 121.92 106.68)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "db12ff95-779a-4b40-af3d-8988095d22e0")
+	)
+	(junction
 		(at 139.7 46.99)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3210,6 +3315,30 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "df095525-f59b-4f88-8b04-e33a52081271")
+	)
+	(junction
+		(at 245.11 146.05)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ed8aece6-2246-4aa4-85de-57a20385b7c4")
+	)
+	(junction
+		(at 198.12 45.72)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ed96fb04-1261-4b5a-a05f-4faf832b8f3a")
+	)
+	(junction
+		(at 191.77 45.72)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "efe7be50-400a-401a-ab34-adec31b0f8c1")
+	)
+	(junction
+		(at 237.49 45.72)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f9409dff-7c1c-4c96-a063-baddfa55d21b")
 	)
 	(wire
 		(pts
@@ -3230,16 +3359,6 @@
 			(type default)
 		)
 		(uuid "0828f887-1737-4af4-b2a2-7158cf580b3e")
-	)
-	(wire
-		(pts
-			(xy 248.92 116.84) (xy 248.92 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0874f60b-7d44-44b5-9254-c7ed460c453f")
 	)
 	(wire
 		(pts
@@ -3323,16 +3442,6 @@
 	)
 	(wire
 		(pts
-			(xy 248.92 111.76) (xy 243.84 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "32fe5207-48d5-41b3-8a89-15c4c73fde76")
-	)
-	(wire
-		(pts
 			(xy 259.08 109.22) (xy 243.84 109.22)
 		)
 		(stroke
@@ -3340,16 +3449,6 @@
 			(type default)
 		)
 		(uuid "3425787d-1cb6-4bb2-b0b7-41ce8dd0b8c5")
-	)
-	(wire
-		(pts
-			(xy 250.19 148.59) (xy 250.19 143.51)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3eb2d98d-8c74-40eb-a234-15cff9e4036d")
 	)
 	(wire
 		(pts
@@ -3453,7 +3552,7 @@
 	)
 	(wire
 		(pts
-			(xy 184.15 45.72) (xy 193.04 45.72)
+			(xy 184.15 45.72) (xy 191.77 45.72)
 		)
 		(stroke
 			(width 0)
@@ -3533,6 +3632,16 @@
 	)
 	(wire
 		(pts
+			(xy 191.77 45.72) (xy 198.12 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "67df7eb2-1e80-42d9-9b32-a692aa634f47")
+	)
+	(wire
+		(pts
 			(xy 224.79 50.8) (xy 224.79 58.42)
 		)
 		(stroke
@@ -3553,17 +3662,17 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 45.72) (xy 201.93 45.72)
+			(xy 121.92 96.52) (xy 121.92 106.68)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "7f054b07-3721-451c-bcba-266070c1dbda")
+		(uuid "7bc73fd0-82c3-4a08-acb8-b55ed65402b4")
 	)
 	(wire
 		(pts
-			(xy 224.79 45.72) (xy 236.22 45.72)
+			(xy 224.79 45.72) (xy 237.49 45.72)
 		)
 		(stroke
 			(width 0)
@@ -3633,6 +3742,26 @@
 	)
 	(wire
 		(pts
+			(xy 198.12 45.72) (xy 201.93 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8fc42864-0fb6-4117-9c5c-b31fc3e40557")
+	)
+	(wire
+		(pts
+			(xy 100.33 106.68) (xy 96.52 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "909b40e6-178a-430a-a58c-49e884f72a40")
+	)
+	(wire
+		(pts
 			(xy 198.12 143.51) (xy 219.71 143.51)
 		)
 		(stroke
@@ -3650,6 +3779,16 @@
 			(type default)
 		)
 		(uuid "95ec17a9-0197-486b-a9a3-0c7c877e7985")
+	)
+	(wire
+		(pts
+			(xy 245.11 143.51) (xy 245.11 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "97a1e4a9-9cce-4283-8815-831507b162f8")
 	)
 	(wire
 		(pts
@@ -3673,7 +3812,7 @@
 	)
 	(wire
 		(pts
-			(xy 231.14 53.34) (xy 236.22 53.34)
+			(xy 231.14 53.34) (xy 237.49 53.34)
 		)
 		(stroke
 			(width 0)
@@ -3713,6 +3852,16 @@
 	)
 	(wire
 		(pts
+			(xy 115.57 96.52) (xy 121.92 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a6b6d33c-c0b4-4209-9cfa-40badcf7ee4a")
+	)
+	(wire
+		(pts
 			(xy 196.85 111.76) (xy 218.44 111.76)
 		)
 		(stroke
@@ -3720,16 +3869,6 @@
 			(type default)
 		)
 		(uuid "a79fc48f-98c8-4bbe-9f89-befef56b4796")
-	)
-	(wire
-		(pts
-			(xy 233.68 48.26) (xy 236.22 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ab674358-8c09-4e1a-a7ea-97a9613e1a24")
 	)
 	(wire
 		(pts
@@ -3763,16 +3902,6 @@
 	)
 	(wire
 		(pts
-			(xy 250.19 143.51) (xy 245.11 143.51)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "af61d3ba-f0f3-478e-b7e9-6229757c7322")
-	)
-	(wire
-		(pts
 			(xy 193.04 119.38) (xy 196.85 119.38)
 		)
 		(stroke
@@ -3780,16 +3909,6 @@
 			(type default)
 		)
 		(uuid "b2da4970-777b-4490-b3e1-a38c874a9648")
-	)
-	(wire
-		(pts
-			(xy 236.22 48.26) (xy 236.22 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b319ec02-701a-454f-8753-289c47089f37")
 	)
 	(wire
 		(pts
@@ -3813,7 +3932,7 @@
 	)
 	(wire
 		(pts
-			(xy 247.65 45.72) (xy 236.22 45.72)
+			(xy 247.65 45.72) (xy 237.49 45.72)
 		)
 		(stroke
 			(width 0)
@@ -3830,6 +3949,16 @@
 			(type default)
 		)
 		(uuid "bc20f981-fd72-40c5-9c9b-338e94346a45")
+	)
+	(wire
+		(pts
+			(xy 115.57 106.68) (xy 121.92 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bcededae-ba1b-494d-b982-df72120f74f5")
 	)
 	(wire
 		(pts
@@ -3903,6 +4032,16 @@
 	)
 	(wire
 		(pts
+			(xy 100.33 96.52) (xy 96.52 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d5a02d63-feca-4462-88e1-a03ab4b0a774")
+	)
+	(wire
+		(pts
 			(xy 267.97 147.32) (xy 267.97 140.97)
 		)
 		(stroke
@@ -3933,6 +4072,16 @@
 	)
 	(wire
 		(pts
+			(xy 243.84 111.76) (xy 243.84 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dfb6ae29-66c4-4da0-9037-a1b5031fb14f")
+	)
+	(wire
+		(pts
 			(xy 224.79 48.26) (xy 231.14 48.26)
 		)
 		(stroke
@@ -3953,6 +4102,16 @@
 	)
 	(wire
 		(pts
+			(xy 121.92 106.68) (xy 121.92 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ecb9a999-7bca-4c83-bc36-01c76b675e36")
+	)
+	(wire
+		(pts
 			(xy 121.92 129.54) (xy 121.92 132.08)
 		)
 		(stroke
@@ -3961,9 +4120,9 @@
 		)
 		(uuid "f1b9a238-bab2-44c9-bc69-3bd56f3e3f6f")
 	)
-	(global_label "MotorA_IN1"
+	(global_label "MotorA_IN2"
 		(shape input)
-		(at 83.82 66.04 180)
+		(at 83.82 71.12 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3971,9 +4130,9 @@
 			)
 			(justify right)
 		)
-		(uuid "09504f50-9fe3-4b24-b371-dbe91b4a4753")
+		(uuid "0581d995-7a37-4d1c-8145-4b43836dd9fe")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 70.3725 66.04 0)
+			(at 70.3725 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4046,30 +4205,6 @@
 		(uuid "20bd6b3e-cafa-41c9-a252-df484ba85309")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 258.9808 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "GPIO8"
-		(shape input)
-		(at 119.38 58.42 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "2680ad47-66ed-4335-b60b-4fd4628a594c")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 128.05 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4201,30 +4336,6 @@
 			)
 		)
 	)
-	(global_label "MotorA_IN2"
-		(shape input)
-		(at 83.82 68.58 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "4a9dfe65-da5f-454e-9f53-ba6bc5c13d1b")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 70.3725 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "MotorA_OUT2"
 		(shape input)
 		(at 243.84 105.41 0)
@@ -4251,7 +4362,7 @@
 	)
 	(global_label "MotorB_IN2"
 		(shape input)
-		(at 119.38 55.88 0)
+		(at 119.38 58.42 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4259,9 +4370,9 @@
 			)
 			(justify left)
 		)
-		(uuid "6c554f74-f0be-4cd9-926d-0a0d64cee9ec")
+		(uuid "67059f33-771f-4814-b996-ed25ad2dc31a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 133.0089 55.88 0)
+			(at 133.0089 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4318,30 +4429,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-			)
-		)
-	)
-	(global_label "MotorB_IN1"
-		(shape input)
-		(at 83.82 71.12 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "7d9fd4a4-81c8-4b25-bd7b-fa23822d3e19")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 70.1911 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
 			)
 		)
 	)
@@ -4513,7 +4600,7 @@
 			)
 		)
 	)
-	(global_label "GPIO8"
+	(global_label "GPIO4"
 		(shape input)
 		(at 142.24 118.11 0)
 		(fields_autoplaced yes)
@@ -4534,6 +4621,30 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+	)
+	(global_label "GPIO4"
+		(shape input)
+		(at 83.82 66.04 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b7fc8279-952f-4ea4-84ff-c64798c01449")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 75.15 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 	)
@@ -4609,6 +4720,30 @@
 			)
 		)
 	)
+	(global_label "MotorA_IN1"
+		(shape input)
+		(at 83.82 68.58 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "cb872407-eafb-405e-8478-c4980c52a741")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 70.3725 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "MotorB_IN1"
 		(shape input)
 		(at 219.71 134.62 180)
@@ -4654,6 +4789,30 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(global_label "MotorB_IN1"
+		(shape input)
+		(at 119.38 55.88 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e3287fa5-dc1f-4e9c-a37c-7d2e293d4c31")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 133.0089 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 	)
@@ -4730,6 +4889,167 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 147.32 67.31 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "01eb95b9-ee22-460a-a450-0b41dbd063f3")
+		(property "Reference" "C12"
+			(at 151.13 66.0399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100n"
+			(at 151.13 68.5799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 148.2852 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 147.32 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 147.32 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "6724ce31-190c-4bc5-a6d3-1c64d5cf0726")
+		)
+		(pin "1"
+			(uuid "7e8da5f7-89f0-4d82-a0c1-705ee6112be3")
+		)
+		(instances
+			(project "innox_boat_board"
+				(path "/44fcc240-eea4-422c-93ae-fb8273d512c5"
+					(reference "C12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 104.14 96.52 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "03a51ac5-71f4-4dbb-949b-068fc8cebd13")
+		(property "Reference" "R9"
+			(at 104.14 92.456 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 104.14 94.488 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 104.14 98.298 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 104.14 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 104.14 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "eeb6ccfe-f101-469e-88f0-1663d4caf724")
+		)
+		(pin "1"
+			(uuid "2d4ee69a-4f01-42d2-b06a-55039f0dbc6b")
+		)
+		(instances
+			(project "innox_boat_board"
+				(path "/44fcc240-eea4-422c-93ae-fb8273d512c5"
+					(reference "R9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 262.89 109.22 90)
 		(unit 1)
@@ -4760,7 +5080,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_2512_6332Metric"
 			(at 262.89 110.998 90)
 			(hide yes)
 			(show_name no)
@@ -4809,6 +5129,162 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 198.12 53.34 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0966d0cf-7f3c-4d6f-acd2-d8aa6cd55f39")
+		(property "Reference" "#PWR024"
+			(at 198.12 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 198.12 58.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 198.12 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 198.12 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 198.12 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c62a3805-b443-4c1e-baa0-f8a8f91ad9e5")
+		)
+		(instances
+			(project "innox_boat_board"
+				(path "/44fcc240-eea4-422c-93ae-fb8273d512c5"
+					(reference "#PWR024")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 147.32 63.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0ac7b7be-d818-4d10-aa3f-612b6e747bdd")
+		(property "Reference" "#PWR025"
+			(at 147.32 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 147.32 58.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 147.32 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 147.32 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 147.32 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e792c1e9-45ee-435a-b62d-56485cf0e378")
+		)
+		(instances
+			(project "innox_boat_board"
+				(path "/44fcc240-eea4-422c-93ae-fb8273d512c5"
+					(reference "#PWR025")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 190.5 115.57 0)
 		(unit 1)
@@ -4830,7 +5306,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1u"
+		(property "Value" "100n"
 			(at 183.896 116.332 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4841,7 +5317,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 191.4652 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -4920,7 +5396,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_2512_6332Metric"
 			(at 264.16 142.748 90)
 			(hide yes)
 			(show_name no)
@@ -5047,6 +5523,160 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+BATT")
+		(at 96.52 96.52 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "154c0dfe-915a-49a6-a180-9bc84424427d")
+		(property "Reference" "#PWR031"
+			(at 96.52 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+BATT"
+			(at 96.52 91.948 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 96.52 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 96.52 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+BATT\""
+			(at 96.52 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f9abf637-2ea7-4679-9b62-52358311b42c")
+		)
+		(instances
+			(project "innox_boat_board"
+				(path "/44fcc240-eea4-422c-93ae-fb8273d512c5"
+					(reference "#PWR031")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 147.32 71.12 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1a45983a-e6aa-4e30-8789-6dba3094fbc5")
+		(property "Reference" "#PWR029"
+			(at 147.32 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 147.32 75.438 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 147.32 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 147.32 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 147.32 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "706861b0-2842-495a-85ee-b348945e3276")
+		)
+		(instances
+			(project "innox_boat_board"
+				(path "/44fcc240-eea4-422c-93ae-fb8273d512c5"
+					(reference "#PWR029")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 254 68.58 0)
 		(unit 1)
@@ -5080,7 +5710,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 254.9652 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -5316,7 +5946,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 199.0852 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -5366,7 +5996,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 193.04 49.53 0)
+		(at 191.77 49.53 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5376,7 +6006,7 @@
 		(dnp no)
 		(uuid "2ee3cd16-e5cc-4336-8fdc-fd2834b7b5ed")
 		(property "Reference" "C4"
-			(at 185.928 48.006 0)
+			(at 188.214 47.498 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5387,7 +6017,7 @@
 			)
 		)
 		(property "Value" "10u"
-			(at 185.928 50.546 0)
+			(at 187.198 52.07 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5397,8 +6027,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 194.0052 53.34 0)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 192.7352 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5409,7 +6039,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 193.04 49.53 0)
+			(at 191.77 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5420,7 +6050,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 193.04 49.53 0)
+			(at 191.77 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5524,85 +6154,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 252.73 116.84 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3fade1cf-6a43-43c9-bb0a-1749a05b9cc8")
-		(property "Reference" "R3"
-			(at 252.73 121.412 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10k"
-			(at 252.73 119.38 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 252.73 118.618 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 252.73 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 252.73 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "2b099a9e-e066-4293-9a60-27c5a653d1bd")
-		)
-		(pin "1"
-			(uuid "14d2a287-8d10-4263-a667-6bdc61dbc9c5")
-		)
-		(instances
-			(project "innox_boat_board"
-				(path "/44fcc240-eea4-422c-93ae-fb8273d512c5"
-					(reference "R3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 265.43 68.58 0)
 		(unit 1)
@@ -5635,7 +6186,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 266.3952 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -5792,7 +6343,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 111.76 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -5882,7 +6433,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ESP32-C3_SUPERMINI_SMD:MODULE_ESP32-C3_SUPERMINI"
+		(property "Footprint" "Library:MODULE_ESP32-C3_SUPERMINI"
 			(at 101.6 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -6439,7 +6990,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1u"
+		(property "Value" "100n"
 			(at 185.166 148.082 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6450,7 +7001,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 192.7352 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -6499,8 +7050,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 254 148.59 90)
+		(lib_id "power:+3.3V")
+		(at 96.52 106.68 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6508,9 +7059,11 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "60d57745-63fe-45c8-b2c2-d7a549cfc1ef")
-		(property "Reference" "R2"
-			(at 254 153.162 90)
+		(fields_autoplaced yes)
+		(uuid "630b07ac-4bb2-451d-9309-bd2e62c13014")
+		(property "Reference" "#PWR030"
+			(at 96.52 110.49 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6519,8 +7072,8 @@
 				)
 			)
 		)
-		(property "Value" "10k"
-			(at 254 151.13 90)
+		(property "Value" "+3.3V"
+			(at 96.52 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6530,7 +7083,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 254 150.368 90)
+			(at 96.52 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6541,7 +7094,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 254 148.59 0)
+			(at 96.52 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6551,8 +7104,8 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
-			(at 254 148.59 0)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 96.52 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6561,17 +7114,90 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(pin "2"
-			(uuid "7ab732fa-26bc-4ca0-b3b7-3cbbf4ed0b27")
 		)
 		(pin "1"
-			(uuid "69afb3c4-cae6-44d4-a703-ddd51dc1671e")
+			(uuid "75bb7641-f74c-4642-a106-5d8f8810fcab")
 		)
 		(instances
 			(project "innox_boat_board"
 				(path "/44fcc240-eea4-422c-93ae-fb8273d512c5"
-					(reference "R2")
+					(reference "#PWR030")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 57.15 130.81 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "68326ac8-5cec-413a-9c99-c2e52a1215fc")
+		(property "Reference" "H1"
+			(at 59.69 129.5399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 59.69 132.0799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_DIN965_Pad"
+			(at 57.15 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 57.15 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 57.15 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "innox_boat_board"
+				(path "/44fcc240-eea4-422c-93ae-fb8273d512c5"
+					(reference "H1")
 					(unit 1)
 				)
 			)
@@ -6598,7 +7224,7 @@
 				)
 			)
 		)
-		(property "Value" "150"
+		(property "Value" "10k"
 			(at 104.14 112.268 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6608,7 +7234,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 104.14 116.078 90)
 			(hide yes)
 			(show_name no)
@@ -6677,7 +7303,7 @@
 				)
 			)
 		)
-		(property "Value" "150"
+		(property "Value" "10k"
 			(at 104.14 127.508 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6687,7 +7313,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 104.14 131.318 90)
 			(hide yes)
 			(show_name no)
@@ -6846,7 +7472,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Inductor_SMD:L_Wuerth_MAPI-5030"
 			(at 251.46 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -6927,7 +7553,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 197.8152 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -6977,7 +7603,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 193.04 53.34 0)
+		(at 191.77 53.34 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6988,7 +7614,7 @@
 		(fields_autoplaced yes)
 		(uuid "899b620c-4cb5-498c-851e-3fa59b930c14")
 		(property "Reference" "#PWR01"
-			(at 193.04 59.69 0)
+			(at 191.77 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6999,7 +7625,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 193.04 58.42 0)
+			(at 191.77 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7009,7 +7635,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 193.04 53.34 0)
+			(at 191.77 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7020,7 +7646,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 193.04 53.34 0)
+			(at 191.77 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7031,7 +7657,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 193.04 53.34 0)
+			(at 191.77 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7209,6 +7835,96 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:LED")
+		(at 111.76 106.68 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "942432a1-a8ee-485d-9870-09423f7f4cce")
+		(property "Reference" "D5"
+			(at 111.76 101.854 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LED"
+			(at 111.506 103.886 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
+			(at 111.76 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 111.76 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 111.76 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 111.76 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "a72efa66-393a-4c58-bbc1-38d8ca6b2ea1")
+		)
+		(pin "1"
+			(uuid "ad3c4ced-bc9d-4b5b-9074-2b179b3b9a2f")
+		)
+		(instances
+			(project "innox_boat_board"
+				(path "/44fcc240-eea4-422c-93ae-fb8273d512c5"
+					(reference "D5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 133.35 43.18 0)
 		(unit 1)
@@ -7242,7 +7958,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 134.3152 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -7368,6 +8084,82 @@
 		)
 	)
 	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 57.15 143.51 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "962f0cec-8387-42fc-a5fc-f0ac5c721f08")
+		(property "Reference" "H3"
+			(at 59.69 142.2399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 59.69 144.7799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_DIN965_Pad"
+			(at 57.15 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 57.15 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 57.15 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "innox_boat_board"
+				(path "/44fcc240-eea4-422c-93ae-fb8273d512c5"
+					(reference "H3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+5V")
 		(at 161.29 125.73 0)
 		(unit 1)
@@ -7467,7 +8259,7 @@
 				)
 			)
 		)
-		(property "Value" "D_Schottky"
+		(property "Value" "DSS34"
 			(at 155.8925 35.56 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7477,7 +8269,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 156.21 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -7634,7 +8426,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 111.76 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -7792,7 +8584,7 @@
 				)
 			)
 		)
-		(property "Value" "150"
+		(property "Value" "10k"
 			(at 104.14 119.888 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7802,7 +8594,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 104.14 123.698 90)
 			(hide yes)
 			(show_name no)
@@ -7851,6 +8643,96 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:LED")
+		(at 111.76 96.52 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b42fe33e-645a-406f-97c6-17ea46b3e53c")
+		(property "Reference" "D6"
+			(at 111.76 91.694 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LED"
+			(at 111.506 93.726 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
+			(at 111.76 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 111.76 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 111.76 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 111.76 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "10e32ce9-491d-40e7-9d24-1e0bb28d62ca")
+		)
+		(pin "1"
+			(uuid "073bf123-762a-4df6-aca9-6d75c9477d33")
+		)
+		(instances
+			(project "innox_boat_board"
+				(path "/44fcc240-eea4-422c-93ae-fb8273d512c5"
+					(reference "D6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 144.78 43.18 0)
 		(unit 1)
@@ -7873,7 +8755,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "47u"
+		(property "Value" "100n"
 			(at 148.59 44.4499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7884,7 +8766,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 145.7452 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -7963,7 +8845,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 111.76 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -8095,83 +8977,6 @@
 			(project "innox_boat_board"
 				(path "/44fcc240-eea4-422c-93ae-fb8273d512c5"
 					(reference "#PWR011")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3.3V")
-		(at 257.81 148.59 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "ccc5c9de-7c92-4b72-8b45-5e8dc0dda534")
-		(property "Reference" "#PWR013"
-			(at 257.81 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 257.81 144.272 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 257.81 148.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 257.81 148.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 257.81 148.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f1280b8e-24c2-4664-9a68-5bb8b7568557")
-		)
-		(instances
-			(project "innox_boat_board"
-				(path "/44fcc240-eea4-422c-93ae-fb8273d512c5"
-					(reference "#PWR013")
 					(unit 1)
 				)
 			)
@@ -8412,39 +9217,41 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3.3V")
-		(at 256.54 116.84 0)
+		(lib_id "Mechanical:MountingHole")
+		(at 57.15 137.16 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "d7026012-1cd7-4019-9bc9-3b1c9541cfd7")
-		(property "Reference" "#PWR018"
-			(at 256.54 120.65 0)
-			(hide yes)
+		(fields_autoplaced yes)
+		(uuid "d2c345bb-d0cc-4e2b-bab7-fe7bdc521d20")
+		(property "Reference" "H2"
+			(at 59.69 135.8899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "+3.3V"
-			(at 256.54 112.522 0)
+		(property "Value" "MountingHole"
+			(at 59.69 138.4299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 256.54 116.84 0)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_DIN965_Pad"
+			(at 57.15 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8455,7 +9262,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 256.54 116.84 0)
+			(at 57.15 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8465,8 +9272,8 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 256.54 116.84 0)
+		(property "Description" "Mounting Hole without connection"
+			(at 57.15 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8475,14 +9282,11 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(pin "1"
-			(uuid "ad2480c6-e030-4b9d-98b0-d9dcc6c20dda")
 		)
 		(instances
 			(project "innox_boat_board"
 				(path "/44fcc240-eea4-422c-93ae-fb8273d512c5"
-					(reference "#PWR018")
+					(reference "H2")
 					(unit 1)
 				)
 			)
@@ -8561,6 +9365,85 @@
 			(project "innox_boat_board"
 				(path "/44fcc240-eea4-422c-93ae-fb8273d512c5"
 					(reference "#PWR08")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 104.14 106.68 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d9dc8e8d-7208-40c7-b271-2a9aae9ac833")
+		(property "Reference" "R8"
+			(at 104.14 102.616 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 104.14 104.648 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 104.14 108.458 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 104.14 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 104.14 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "9d33c732-c1ff-48b0-9dcc-dcf967a851e6")
+		)
+		(pin "1"
+			(uuid "d967249b-1f54-4385-8b43-b0b71289cf0a")
+		)
+		(instances
+			(project "innox_boat_board"
+				(path "/44fcc240-eea4-422c-93ae-fb8273d512c5"
+					(reference "R8")
 					(unit 1)
 				)
 			)
@@ -8646,7 +9529,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 236.22 49.53 0)
+		(at 237.49 49.53 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8657,7 +9540,7 @@
 		(fields_autoplaced yes)
 		(uuid "e48754c6-24be-4e8f-bcc9-5926cb64dbb2")
 		(property "Reference" "C3"
-			(at 240.03 48.2599 0)
+			(at 241.3 48.2599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8667,8 +9550,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100u"
-			(at 240.03 50.7999 0)
+		(property "Value" "100n"
+			(at 241.3 50.7999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8678,8 +9561,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 237.1852 53.34 0)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 238.4552 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8690,7 +9573,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 236.22 49.53 0)
+			(at 237.49 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8701,7 +9584,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 236.22 49.53 0)
+			(at 237.49 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8758,7 +9641,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x11_P2.54mm_Vertical"
 			(at 137.16 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -9382,6 +10265,163 @@
 			(project "innox_boat_board"
 				(path "/44fcc240-eea4-422c-93ae-fb8273d512c5"
 					(reference "#PWR027")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 198.12 49.53 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "faf976db-3987-4798-ab19-758f86d3a91f")
+		(property "Reference" "C11"
+			(at 193.802 47.498 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10u"
+			(at 193.548 52.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+			(at 199.0852 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 198.12 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 198.12 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "f1383b4f-075e-4f1d-a032-9ef245b055e9")
+		)
+		(pin "1"
+			(uuid "3c57655f-204f-4d8c-9e8b-ef8489d2e340")
+		)
+		(instances
+			(project "innox_boat_board"
+				(path "/44fcc240-eea4-422c-93ae-fb8273d512c5"
+					(reference "C11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 57.15 149.86 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "fcebb86d-37df-4210-8ab0-a4b522bad5b6")
+		(property "Reference" "H4"
+			(at 59.69 148.5899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 59.69 151.1299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_DIN965_Pad"
+			(at 57.15 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 57.15 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 57.15 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "innox_boat_board"
+				(path "/44fcc240-eea4-422c-93ae-fb8273d512c5"
+					(reference "H4")
 					(unit 1)
 				)
 			)
